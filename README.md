@@ -1,4 +1,4 @@
-## SMART DUSTBIN - GRADE 10 CAPSTONE (Computer Engineering Technology)
+## SMART DUSTBIN - GRADE 10 CAPSTONE (Comp. Engineering Technology)
 
 - This project was completed as a summative final for TEJ3MR. It uses the arduino microcontroller to simulate the opening and closing of a dustbin.
 
